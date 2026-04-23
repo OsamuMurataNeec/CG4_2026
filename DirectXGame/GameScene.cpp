@@ -3,7 +3,6 @@
 using namespace KamataEngine;
 
 GameScene::GameScene() {  }
-GameScene::~GameScene() { Model2::StaticFinalize(); }
 
 // デストラクタ
 GameScene::~GameScene() {
