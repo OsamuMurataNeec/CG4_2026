@@ -6,7 +6,6 @@ using namespace KamataEngine;
 //void Effect::Initialize(Model* model, Vector3 position, float rotate, float size)
 void Effect::Initialize(Model* model, float rotate, float size, Vector3 position, Vector3 color)
 {
-
 	// 引数として受け取ったデータをメンバ変数に記録する
 	//textureHandle_ = textureHandle;
 	model_ = model;
